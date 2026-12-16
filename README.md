@@ -24,6 +24,7 @@ flag to retain the CloudX registration code.
 
 | Package version | CloudX adapter | Pangle SDK |
 | --- | --- | --- |
+| `8010006.0.0` | `8.1.0.6.0` | `8.1.0.6` |
 | `8030009.0.0` | `8.3.0.9.0` | `8.3.0.9` |
 
 The package installs CloudX Core and Pangle SDK as dependencies. Import `CloudXCore` in the application. The adapter registers when the application loads.

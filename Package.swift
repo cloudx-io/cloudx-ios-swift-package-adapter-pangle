@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage.git",
-            exact: "8.3.0-release.9"
+            exact: "8.1.0-release.6"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXPangleAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-pangle/releases/download/binary/8030009.0.0/CloudXPangleAdapter.xcframework.zip",
-            checksum: "df544d94f98539baf7de8a75daafd9e029c4b53e885e05c786772ea6ccc804ee"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-pangle/releases/download/binary/8010006.0.0/CloudXPangleAdapter.xcframework.zip",
+            checksum: "7114903b1b83c2dcfa612d71a1bb6634bffc6d13c7c9353507362ba6b66f46c7"
         ),
         .target(
             name: "CloudXPangleAdapterPackage",

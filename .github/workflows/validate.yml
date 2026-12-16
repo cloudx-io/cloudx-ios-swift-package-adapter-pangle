@@ -38,6 +38,6 @@ jobs:
       - name: Verify artifact checksum
         run: |
           curl --fail --location --output /tmp/CloudXPangleAdapter.xcframework.zip \
-            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-pangle/releases/download/binary/8030009.0.0/CloudXPangleAdapter.xcframework.zip
+            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-pangle/releases/download/binary/8010006.0.0/CloudXPangleAdapter.xcframework.zip
           test "$(swift package compute-checksum /tmp/CloudXPangleAdapter.xcframework.zip)" = \
-            "df544d94f98539baf7de8a75daafd9e029c4b53e885e05c786772ea6ccc804ee"
+            "7114903b1b83c2dcfa612d71a1bb6634bffc6d13c7c9353507362ba6b66f46c7"
