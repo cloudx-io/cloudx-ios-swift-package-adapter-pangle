@@ -8,7 +8,7 @@
 @implementation CloudXPangleAdapterObjCTests
 
 - (void)testFrameworkIsLinked {
-    XCTAssertEqualObjects(CLXPangleAdapterVersion, @"8.3.0.9.0");
+    XCTAssertEqualObjects(CLXPangleAdapterVersion, @"8.5.0.5.0");
     XCTAssertNotNil(NSClassFromString(@"CLXPangleInitializer"));
 }
 
